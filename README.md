@@ -2,6 +2,8 @@
 
 A local, no-cloud Home Assistant integration for Aiper robotic pool cleaners (tested on the Surfer S2). It talks directly to the device over its service port on the local network — no BLE, no app, and no dependency on Aiper's cloud service.
 
+![Aiper Pool Cleaner device card in Home Assistant](images/device-card.jpg)
+
 ## Features
 
 - **Sensors:** battery %, charging state, status (standby/cleaning), uptime, current/last cleaning session, and the current cleaning schedule
