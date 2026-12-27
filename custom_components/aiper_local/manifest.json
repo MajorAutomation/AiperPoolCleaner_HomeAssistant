@@ -1,0 +1,12 @@
+{
+  "domain": "aiper_local",
+  "name": "Aiper Pool Cleaner (Local)",
+  "version": "0.1.0",
+  "documentation": "https://github.com/MajorAutomation/AiperPoolCleaner_HomeAssistant",
+  "issue_tracker": "https://github.com/MajorAutomation/AiperPoolCleaner_HomeAssistant/issues",
+  "codeowners": ["@MajorAutomation"],
+  "iot_class": "local_polling",
+  "config_flow": true,
+  "requirements": [],
+  "dependencies": []
+}

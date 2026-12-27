@@ -1,0 +1,56 @@
+set_schedule:
+  name: Set cleaning schedule
+  description: >
+    Writes a cleaning schedule directly to the Aiper over its local service port
+    (AT+TIMING=M,...). Home Assistant does not read this back from the device —
+    it's a write-only command, same as the stock app uses.
+  fields:
+    slot:
+      name: Slot
+      description: Schedule slot index (0 for the primary schedule).
+      required: true
+      example: 0
+      selector:
+        number:
+          min: 0
+          max: 7
+          mode: box
+    mode:
+      name: Mode
+      description: Cleaning mode code for the scheduled run (3 = standard, per capture).
+      required: true
+      example: 3
+      selector:
+        number:
+          min: 0
+          max: 255
+          mode: box
+    days:
+      name: Days
+      description: Days of the week this schedule runs.
+      required: true
+      selector:
+        select:
+          multiple: true
+          options:
+            - mon
+            - tue
+            - wed
+            - thu
+            - fri
+            - sat
+            - sun
+    start:
+      name: Start time
+      description: "Start time, HH:MM:SS."
+      required: true
+      example: "09:00:00"
+      selector:
+        text:
+    end:
+      name: End time
+      description: "End time, HH:MM:SS."
+      required: true
+      example: "16:00:00"
+      selector:
+        text:
