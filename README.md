@@ -38,6 +38,8 @@ Or manually:
 
 Or manually: Settings → Devices & Services → Add Integration → "Aiper Pool Cleaner (Local)" → enter the device's IP address on your local network.
 
+> **Before setup:** give the Aiper a **DHCP reservation** on your router (bind its IP to its MAC address) so it always gets the same local IP. This integration connects by IP address — if your router reassigns it a different one later, Home Assistant will lose contact with the device until the config entry is updated with the new address.
+
 ## Notes
 
 - This integration communicates with the device over its service port (TCP 22222) on your local network. Your Aiper must be on the same network as Home Assistant.
